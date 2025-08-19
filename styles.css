@@ -1,0 +1,36 @@
+body {
+   margin: 50px 50px;
+    align-content: center;
+}
+
+table {
+    width: 400px;
+    border-collapse: collapse;
+    line-height: 2;
+    border: 2px solid #499A7A;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: smaller;
+}
+
+th {
+    background-color: #499A7A;
+    color: white;
+    padding: 10px 10px;
+    text-align: left;
+}
+
+.highlighted {
+    background-color: lightgray;
+}
+
+td {
+    padding-left: 15px;
+}
+
+.sally {
+    color: #499A7A;
+}
+
+.nick {
+    color: #499A7A;
+}
